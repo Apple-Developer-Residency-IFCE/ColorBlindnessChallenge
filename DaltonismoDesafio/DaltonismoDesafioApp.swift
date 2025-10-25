@@ -11,7 +11,7 @@ import SwiftUI
 struct DaltonismoDesafioApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            TaskManagerView()
         }
     }
 }
